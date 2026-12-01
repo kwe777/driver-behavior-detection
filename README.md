@@ -9,7 +9,7 @@
 | 文件 | 用法 |
 | --- | --- |
 | `weights-samples-experiments-v0.1.0.zip` | 解压到源码仓库根目录，导入模型、样例、图标和历史实验产物 |
-| `driver-behaviors-dataset-v10.zip` | 解压到源码仓库根目录，得到 `data/train`、`data/valid` 和 `data/test` |
+| 四个 `driver-behaviors-dataset-v10-*.zip`（`train-1`、`train-2`、`valid`、`test`） | 全部解压到源码仓库根目录，得到完整数据和标注 |
 | `SHA256SUMS.txt` | 用于校验下载文件 |
 
 将资源包解压到仓库根目录，再按下文创建 Python 环境。仓库提供 `requirements-windows-cpu.lock.txt`，记录发布时使用的完整 Windows CPU 依赖版本。
