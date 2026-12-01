@@ -1,0 +1,7 @@
+numpy>=2.0
+opencv-python==5.1.0.95
+PyQt5==5.15.11
+pyttsx3==2.99
+ultralytics==8.4.224
+matplotlib==3.11.2
+pandas==3.1.2

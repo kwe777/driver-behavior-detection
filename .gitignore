@@ -1,0 +1,32 @@
+# Python and local editor state
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.env
+.env.*
+*.log
+
+# Local inputs and model artifacts
+/data/train/
+/data/valid/
+/data/test/
+/data/*.zip
+*.cache
+*.pt
+*.pth
+*.onnx
+*.engine
+/assets/*
+!/assets/README.md
+/samples/*
+!/samples/README.md
+
+# Generated outputs
+/results/
+/runs/
+/test_results/
+/build/
+/dist/
