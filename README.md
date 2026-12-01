@@ -2,6 +2,18 @@
 
 使用 PyQt5、OpenCV 和 Ultralytics YOLO 的 Windows 桌面程序。支持图片、视频和摄像头输入，可显示检测框、提示行为状态并保存结果。模型检测香烟（`cigarette`）、手机（`phone`）和安全带（`seatbelt`）。
 
+## 下载模型与数据
+
+从 [v0.1.0 发布页](https://github.com/kwe777/driver-behavior-detection/releases/tag/v0.1.0) 下载所需文件：
+
+| 文件 | 用法 |
+| --- | --- |
+| `weights-samples-experiments-v0.1.0.zip` | 解压到源码仓库根目录，导入模型、样例、图标和历史实验产物 |
+| `driver-behaviors-dataset-v10.zip` | 解压到源码仓库根目录，得到 `data/train`、`data/valid` 和 `data/test` |
+| `SHA256SUMS.txt` | 用于校验下载文件 |
+
+将资源包解压到仓库根目录，再按下文创建 Python 环境。仓库提供 `requirements-windows-cpu.lock.txt`，记录发布时使用的完整 Windows CPU 依赖版本。
+
 ## 安装
 
 使用 64 位 Windows 和 Python 3.12。从仓库根目录执行以下命令，安装 CPU 版 PyTorch 和项目依赖。
@@ -55,4 +67,6 @@ py -3.12 -m venv .venv
 
 ## 来源和许可
 
-数据集来自 Jui 的 [Driver behaviors v10](https://universe.roboflow.com/jui/driver-behaviors/dataset/10)，发布页标明 CC BY 4.0。Ultralytics YOLO 的发布条款见 [Ultralytics 许可说明](https://www.ultralytics.com/license)。仓库维护者应在公开发布前确定项目源码许可，并核对计划随仓库或 Releases 分发的权重与素材的授权。
+本项目源码按 [AGPL-3.0](LICENSE) 发布。Python 和第三方依赖沿用各自的上游许可。项目依赖 [Ultralytics YOLO](https://www.ultralytics.com/license)，权重所用的训练配置、数据来源和初始权重见 [实验说明](experiments/README.md) 与 [模型说明](models/README.md)。
+
+数据集来自 Jui 的 [Driver behaviors v10](https://universe.roboflow.com/jui/driver-behaviors/dataset/10)，发布页标明 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。数据包保留原始导出署名，附带适配本仓库的相对路径配置。数据集和第三方资源适用各自的许可。
