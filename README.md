@@ -2,6 +2,12 @@
 
 使用 PyQt5、OpenCV 和 Ultralytics YOLO 的 Windows 桌面程序。支持图片、视频和摄像头输入，可显示检测框、提示行为状态并保存结果。模型检测香烟（`cigarette`）、手机（`phone`）和安全带（`seatbelt`）。
 
+## 界面预览
+
+![驾驶员状态检测界面：左侧为输入与识别控件，右侧在驾驶画面中标出香烟的位置](docs/driver-detection-preview.png)
+
+图中蓝框标出了模型检测到的香烟，标签显示置信度为 0.50，画面下方同步显示吸烟警告。
+
 ## 下载模型与数据
 
 从 [v0.1.0 发布页](https://github.com/kwe777/driver-behavior-detection/releases/tag/v0.1.0) 下载所需文件：
